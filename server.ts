@@ -1,3 +1,5 @@
+/// <reference types="node" />
+
 import { env } from "node:process";
 import cors from "cors";
 import express from "express";
