@@ -9,6 +9,8 @@
     // See also https://aka.ms/tsconfig/module
     "module": "NodeNext",
     "target": "ES2022",
+    // Vercel builds TypeScript 7 from a temporary config outside the project.
+    "typeRoots": ["./node_modules/@types"],
     "types": ["node"],
     // For nodejs:
     // "lib": ["esnext"],
